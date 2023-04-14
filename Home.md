@@ -57,3 +57,16 @@ Arguments:
 * int num - number of element.
 ***
 
+## Functions for both lists
+### int search_max_id(void *head, links); 
+Description: max id search.
+Arguments:
+* void *head - list head.
+* int links - number of links.
+***
+### void list_clear(void *head, int links); 
+Description: clear list.
+Arguments:
+* void *head - list head.
+* int links - number of links.
+***
