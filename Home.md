@@ -1,16 +1,16 @@
 # Start
-
+***
 This library is designed to collect all the basic functions for processing lists.
 
 the following is a description of the features that are already present in the library.
 
-
+***
 To use your structure you need to specify the following in your file:
-
+***
 <code>#define SINGLE_LINKED_LIST_INFO_TYPE <Your_structure_name> // for the single-linked list</code>
 
 <code>#define DOUBLE_LINKED_LIST_INFO_TYPE <Your_structure_name> // for the double-linked list</code>
-
+***
 ## Functions for a single-linked list
 ***
 ### slhead_t *sl_head_init();
